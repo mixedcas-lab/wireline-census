@@ -1,15 +1,15 @@
 {
  "title": "Wireline Census",
  "source": "IEEE Xplore API (records collected by adc-census)",
- "updated": "2026-10-25",
+ "updated": "2026-11-15",
  "coverage_from": "1997-01",
  "coverage_to": "2026-10",
- "total": 2593,
- "core": 2573,
+ "total": 2598,
+ "core": 2578,
  "by_venue": {
-  "JSSC": 647,
+  "JSSC": 651,
   "TCAS-I": 193,
-  "TCAS-II": 194,
+  "TCAS-II": 195,
   "TVLSI": 107,
   "VLSI": 276,
   "CICC": 235,
@@ -19,9 +19,9 @@
   "ESSCIRC": 135
  },
  "by_type": {
-  "Analog/mixed-signal": 2347,
+  "Analog/mixed-signal": 2352,
   "DSP (no ADC)": 91,
   "ADC/DAC-based": 135
  },
- "last_run_new": 0
+ "last_run_new": 5
 }
